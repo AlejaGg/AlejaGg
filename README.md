@@ -1,7 +1,7 @@
 <!-- ==================== BANNER ==================== -->
 <p align="center">
   <a href="https://github.com/AlejaGg">
-    <img src="./Banner.jpeg" alt="MiryamDevs Banner" width="100%" />
+    <img src="./Banner2.jpeg" alt="MiryamDevs Banner" width="100%" />
   </a>
 </p>
 
@@ -33,93 +33,118 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=ABOUT%20ME&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
 
-Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity.
+<p align="left">
+  Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity to turn complex requirements into reliable, scalable software.
+</p>
 
-<table>
-  <tr>
-    <th width="33%" align="center">
-      <img src="https://img.shields.io/badge/Web_%26_Mobile-0F766E?style=for-the-badge&logo=react&logoColor=2DD4BF" />
-    </th>
-    <th width="33%" align="center">
-      <img src="https://img.shields.io/badge/Backend_%26_Integration-9A3412?style=for-the-badge&logo=nodedotjs&logoColor=FB923C" />
-    </th>
-    <th width="33%" align="center">
-      <img src="https://img.shields.io/badge/Data%2C_QA_%26_AI-1E3A8A?style=for-the-badge&logo=python&logoColor=60A5FA" />
-    </th>
-  </tr>
-  <tr>
-    <td width="33%" valign="top" align="center">
-      Responsive interfaces and reusable components using Angular, React, Astro, and Flutter.
-    </td>
-    <td width="33%" valign="top" align="center">
-      REST APIs, ORMs, and enterprise integration with Node.js/Express, NestJS, Django, FastAPI, Flask, and MuleSoft.
-    </td>
-    <td width="33%" valign="top" align="center">
-      Data analytics pipelines, SQL validation, automated testing, and AI model training in Python.
-    </td>
-  </tr>
+<p align="center">
+  <img src="https://img.shields.io/badge/SOLID_Principles-0D1117?style=for-the-badge&logo=checkmarx&logoColor=2DD4BF" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Layered_Architecture-0D1117?style=for-the-badge&logo=databricks&logoColor=2DD4BF" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Relational_Integrity-0D1117?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" />
+</p>
+
+<br/>
+
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th width="33%" align="center">
+        <img src="https://img.shields.io/badge/WEB_%26_MOBILE-0D1117?style=flat-square&logo=react&logoColor=2DD4BF" alt="Web & Mobile" />
+      </th>
+      <th width="33%" align="center">
+        <img src="https://img.shields.io/badge/BACKEND_%26_API-0D1117?style=flat-square&logo=nodedotjs&logoColor=2DD4BF" alt="Backend & API" />
+      </th>
+      <th width="33%" align="center">
+        <img src="https://img.shields.io/badge/DATA,_QA_%26_AI-0D1117?style=flat-square&logo=python&logoColor=2DD4BF" alt="Data, QA & AI" />
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="33%" valign="top" align="center">
+        <br/>
+        <b>Responsive UIs &amp; reusable</b><br/>
+        component systems<br/><br/>
+        <code>Angular</code> <code>React</code><br/>
+        <code>Astro</code> <code>Flutter</code>
+        <br/><br/>
+      </td>
+      <td width="33%" valign="top" align="center">
+        <br/>
+        <b>REST APIs, ORMs &amp;</b><br/>
+        enterprise integrations<br/><br/>
+        <code>Node.js</code> <code>NestJS</code> <code>Django</code><br/>
+        <code>FastAPI</code> <code>Flask</code> <code>MuleSoft</code>
+        <br/><br/>
+      </td>
+      <td width="33%" valign="top" align="center">
+        <br/>
+        <b>Pipelines, SQL validation</b><br/>
+        &amp; automated QA / ML<br/><br/>
+        <code>Python</code> <code>SQL QA</code><br/>
+        <code>QA Auto</code> <code>AI Models</code>
+        <br/><br/>
+      </td>
+    </tr>
+  </tbody>
 </table>
-
 <!-- ==================== FRANJA: EXPERIENCE ==================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:7C2D12,50:FB923C,75:7C2D12,100:0D1117&height=42&text=EXPERIENCE&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
 
 <table width="100%">
-  <tr>
-    <td width="28%" valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:115E59&height=30&text=MENTOR%20PRO&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
-      <sub>Mar 2025 – Nov 2025</sub>
-    </td>
-    <td valign="top">
-      <b>Web Developer & Administrator</b>
-      <details>
-        <summary><sub>Ver detalles</sub></summary>
+  <thead>
+    <tr>
+      <th width="28%" align="left">Company &amp; Period</th>
+      <th width="72%" align="left">Role &amp; Responsibilities</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="28%" valign="top" align="left">
+        <img src="https://img.shields.io/badge/MENTOR_PRO-0D1117?style=flat-square&logo=briefcase&logoColor=FB923C" alt="MENTOR PRO" /><br/>
+        <b>Mar 2025 – Nov 2025</b>
+      </td>
+      <td width="72%" valign="top" align="left">
+        <b>Web Developer &amp; Administrator</b><br/>
         End-to-end web platform management, feature implementation, performance optimization, and technical leadership.
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:9A3412,100:7C2D12&height=30&text=Riosoft369&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
-      <sub>Aug 2025 – Sep 2025 · Jul 2026</sub>
-    </td>
-    <td valign="top">
-      <b>Software Developer (Practical Recognition)</b>
-      <details>
-        <summary><sub>Ver detalles</sub></summary>
+      </td>
+    </tr>
+    <tr>
+      <td width="28%" valign="top" align="left">
+        <img src="https://img.shields.io/badge/RIOSOFt369-0D1117?style=flat-square&logo=code&logoColor=FB923C" alt="Riosoft369" /><br/>
+        <b>Aug 2025 – Sep 2025 · Jul 2026</b>
+      </td>
+      <td width="72%" valign="top" align="left">
+        <b>Software Developer (Practical Recognition)</b><br/>
         REST API development with Node.js and Express, MySQL schema design, Sequelize ORM, reusable Angular UI components, Git workflows, and SOLID architecture.
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:172554&height=30&text=BI-Data%20Research&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
-      <sub>Sep 2025 – Feb 2026</sub>
-    </td>
-    <td valign="top">
-      <b>Researcher</b>
-      <details>
-        <summary><sub>Ver detalles</sub></summary>
+      </td>
+    </tr>
+    <tr>
+      <td width="28%" valign="top" align="left">
+        <img src="https://img.shields.io/badge/BI--DATA_RESEARCH-0D1117?style=flat-square&logo=chartdotjs&logoColor=FB923C" alt="BI-Data Research" /><br/>
+        <b>Sep 2025 – Feb 2026</b>
+      </td>
+      <td width="72%" valign="top" align="left">
+        <b>Researcher</b><br/>
         Business Intelligence and Data Analytics tooling supporting MSME ecosystems in Riobamba and Ambato.
-      </details>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:334155,100:0F172A&height=30&text=Tele-Education&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
-      <sub>Mar 2025 – Jul 2025</sub>
-    </td>
-    <td valign="top">
-      <b>Digital Production & Design Assistant</b>
-      <details>
-        <summary><sub>Ver detalles</sub></summary>
+      </td>
+    </tr>
+    <tr>
+      <td width="28%" valign="top" align="left">
+        <img src="https://img.shields.io/badge/TELE--EDUCATION-0D1117?style=flat-square&logo=moodle&logoColor=FB923C" alt="Tele-Education" /><br/>
+        <b>Mar 2025 – Jul 2025</b>
+      </td>
+      <td width="72%" valign="top" align="left">
+        <b>Digital Production &amp; Design Assistant</b><br/>
         Interactive learning resources, responsive HTML/CSS layouts for Moodle, H5P prototypes, and AI-assisted educational activities.
-      </details>
-    </td>
-  </tr>
+      </td>
+    </tr>
+  </tbody>
 </table>
-
 <!-- ==================== FRANJA: TECH STACK ==================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1E3A8A,50:3B82F6,75:1E3A8A,100:0D1117&height=42&text=TECH%20STACK&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
