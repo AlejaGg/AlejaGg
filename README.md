@@ -7,9 +7,10 @@
 
 <!-- ==================== ENCABEZADO ANIMADO (IZQUIERDA) ==================== -->
 <a href="https://github.com/AlejaGg">
-  <img src="./assets/clean-ticker-banner.svg" alt="Miryam Guerrero — Software Engineer" width="100%" />
+  <img src="./cinta.svg" alt="Miryam Guerrero — Software Engineer" width="100%" />
 </a>
-
+<br>
+</br>
 <!-- ==================== ENLACES SOCIALES ==================== -->
 <p align="center">
   <a href="https://github.com/AlejaGg" target="_blank">
@@ -25,7 +26,8 @@
     <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio" />
   </a>
 </p>
-
+<br>
+</br>
 <!-- ==================== FRANJA: ABOUT ME ==================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=ABOUT%20ME&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
