@@ -1,14 +1,14 @@
 <!-- ==================== BANNER ==================== -->
 <p align="center">
   <a href="https://github.com/AlejaGg">
-    <img src="./assets/banner.png" alt="MiryamDevs Banner" width="100%" />
+    <img src="./Banner.jpeg" alt="MiryamDevs Banner" width="100%" />
   </a>
 </p>
 
-<!-- ==================== ENCABEZADO ANIMADO MINIMALISTA ==================== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=720&lines=Miryam+Guerrero+%E2%80%94+Software+Engineer;Full-Stack+Development+%26+REST+API+Integration;Data+Analytics%2C+QA+%26+AI+Model+Training" alt="Typing SVG" />
-</p>
+<!-- ==================== ENCABEZADO ANIMADO (IZQUIERDA) ==================== -->
+<a href="https://github.com/AlejaGg">
+  <img src="./assets/clean-ticker-banner.svg" alt="Miryam Guerrero — Software Engineer" width="100%" />
+</a>
 
 <!-- ==================== ENLACES SOCIALES ==================== -->
 <p align="center">
@@ -26,79 +26,102 @@
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:14B8A6,100:0D1117&height=2" width="100%" />
-
-### About Me
+<!-- ==================== FRANJA: ABOUT ME ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=ABOUT%20ME&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
+</p>
 
 Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity.
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <b>Web & Mobile</b><br/>
+    <th width="33%" align="center">
+      <img src="https://img.shields.io/badge/Web_%26_Mobile-0F766E?style=for-the-badge&logo=react&logoColor=2DD4BF" />
+    </th>
+    <th width="33%" align="center">
+      <img src="https://img.shields.io/badge/Backend_%26_Integration-9A3412?style=for-the-badge&logo=nodedotjs&logoColor=FB923C" />
+    </th>
+    <th width="33%" align="center">
+      <img src="https://img.shields.io/badge/Data%2C_QA_%26_AI-1E3A8A?style=for-the-badge&logo=python&logoColor=60A5FA" />
+    </th>
+  </tr>
+  <tr>
+    <td width="33%" valign="top" align="center">
       Responsive interfaces and reusable components using Angular, React, Astro, and Flutter.
     </td>
-    <td width="33%" valign="top">
-      <b>Backend & Integration</b><br/>
+    <td width="33%" valign="top" align="center">
       REST APIs, ORMs, and enterprise integration with Node.js/Express, NestJS, Django, FastAPI, Flask, and MuleSoft.
     </td>
-    <td width="33%" valign="top">
-      <b>Data, QA & AI</b><br/>
+    <td width="33%" valign="top" align="center">
       Data analytics pipelines, SQL validation, automated testing, and AI model training in Python.
     </td>
   </tr>
 </table>
 
----
+<!-- ==================== FRANJA: EXPERIENCE ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:7C2D12,50:FB923C,75:7C2D12,100:0D1117&height=42&text=EXPERIENCE&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
+</p>
 
-### Experience
-
-<table>
+<table width="100%">
   <tr>
     <td width="28%" valign="top">
-      <b>MENTOR PRO</b><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F766E,100:115E59&height=30&text=MENTOR%20PRO&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
       <sub>Mar 2025 – Nov 2025</sub>
     </td>
     <td valign="top">
-      <b>Web Developer & Administrator</b><br/>
-      End-to-end web platform management, feature implementation, performance optimization, and technical leadership.
+      <b>Web Developer & Administrator</b>
+      <details>
+        <summary><sub>Ver detalles</sub></summary>
+        End-to-end web platform management, feature implementation, performance optimization, and technical leadership.
+      </details>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <b>Riosoft369</b><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:9A3412,100:7C2D12&height=30&text=Riosoft369&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
       <sub>Aug 2025 – Sep 2025 · Jul 2026</sub>
     </td>
     <td valign="top">
-      <b>Software Developer (Practical Recognition)</b><br/>
-      REST API development with Node.js and Express, MySQL schema design, Sequelize ORM, reusable Angular UI components, Git workflows, and SOLID architecture.
+      <b>Software Developer (Practical Recognition)</b>
+      <details>
+        <summary><sub>Ver detalles</sub></summary>
+        REST API development with Node.js and Express, MySQL schema design, Sequelize ORM, reusable Angular UI components, Git workflows, and SOLID architecture.
+      </details>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <b>BI-Data Research</b><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E3A8A,100:172554&height=30&text=BI-Data%20Research&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
       <sub>Sep 2025 – Feb 2026</sub>
     </td>
     <td valign="top">
-      <b>Researcher</b><br/>
-      Business Intelligence and Data Analytics tooling supporting MSME ecosystems in Riobamba and Ambato.
+      <b>Researcher</b>
+      <details>
+        <summary><sub>Ver detalles</sub></summary>
+        Business Intelligence and Data Analytics tooling supporting MSME ecosystems in Riobamba and Ambato.
+      </details>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <b>Tele-Education Digital Production</b><br/>
+      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:334155,100:0F172A&height=30&text=Tele-Education&fontSize=12&fontColor=FFFFFF&fontAlignY=55" width="100%" /><br/>
       <sub>Mar 2025 – Jul 2025</sub>
     </td>
     <td valign="top">
-      <b>Digital Production & Design Assistant</b><br/>
-      Interactive learning resources, responsive HTML/CSS layouts for Moodle, H5P prototypes, and AI-assisted educational activities.
+      <b>Digital Production & Design Assistant</b>
+      <details>
+        <summary><sub>Ver detalles</sub></summary>
+        Interactive learning resources, responsive HTML/CSS layouts for Moodle, H5P prototypes, and AI-assisted educational activities.
+      </details>
     </td>
   </tr>
 </table>
 
----
-
-### Tech Stack
+<!-- ==================== FRANJA: TECH STACK ==================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1E3A8A,50:3B82F6,75:1E3A8A,100:0D1117&height=42&text=TECH%20STACK&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
+</p>
 
 <div align="center">
 
@@ -171,26 +194,28 @@ Software Engineer focused on building maintainable full-stack and cross-platform
 
 </div>
 
----
-
-### GitHub Activity
-
+<!-- ==================== FRANJA: GITHUB ACTIVITY ==================== -->
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top Languages" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=GITHUB%20ACTIVITY&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
 
+<details open>
+  <summary><b>Estadísticas y Rachas</b></summary>
+  <br/>
+  <p align="center">
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" alt="GitHub Stats" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top Languages" />
+  </p>
+
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  </p>
+</details>
+
+<!-- ==================== FRANJA: CONTRIBUTION SNAKE ==================== -->
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:7C2D12,50:FB923C,75:7C2D12,100:0D1117&height=42&text=CONTRIBUTION%20SNAKE&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlejaGg&bg_color=0D1117&color=2DD4BF&line=FB923C&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="95%" />
-</p>
-
----
-
-### Contribution Snake
 
 <p align="center">
   <picture>
@@ -199,5 +224,3 @@ Software Engineer focused on building maintainable full-stack and cross-platform
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AlejaGg/AlejaGg/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FB923C,100:0D1117&height=2" width="100%" />
