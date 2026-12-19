@@ -1,107 +1,156 @@
-<!-- ==================== BANNER PRINCIPAL ==================== -->
+<!-- ==================== BANNER ==================== -->
 <p align="center">
   <a href="https://github.com/AlejaGg">
-    <img src="./assets/banner.png" alt="MiryamDevs — Software Developer, Data Analyst & AI Model Trainer" width="100%" />
+    <img src="./assets/banner.png" alt="MiryamDevs Banner" width="100%" />
   </a>
 </p>
 
-<!-- ==================== SUBTÍTULO ANIMADO ==================== -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=14B8A6&center=true&vCenter=true&width=760&lines=MiryamDevs+%7C+Astro+%26+React+Web+Apps;Data+Pipelines+%26+SQL+Analytics;AI+Model+Training+%26+QA+Automation" alt="Typing SVG" />
-</div>
+<!-- ==================== ENCABEZADO ANIMADO MINIMALISTA ==================== -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=2DD4BF&center=true&vCenter=true&width=720&lines=Miryam+Guerrero+%E2%80%94+Software+Engineer;Full-Stack+Development+%26+REST+API+Integration;Data+Analytics%2C+QA+%26+AI+Model+Training" alt="Typing SVG" />
+</p>
 
-<!-- ==================== BADGES SOCIALES ==================== -->
-<div align="center">
+<!-- ==================== ENLACES SOCIALES ==================== -->
+<p align="center">
   <a href="https://github.com/AlejaGg" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/TU-USUARIO/" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="mailto:TU-CORREO@gmail.com" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:alejaguerrero083@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
   <a href="https://TU-PORTAFOLIO.com" target="_blank">
-    <img height="30" src="https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio" />
   </a>
-</div>
+</p>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:14B8A6,100:0D1117&height=2" width="100%" />
 
----
+### About Me
 
-### 👩‍💻 About Me
+Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity.
 
-Software Engineer focused on building reliable web applications, turning raw datasets into clear decisions, and training practical AI/ML models—backed by database validation and automated quality checks.
-
-- 🔭 **Currently building:** Full-stack apps, data validation workflows, and AI model training experiments.
-- 🌱 **Core stack:** **Astro**, **React**, **NestJS**, **Django**, **Python**, and **Supabase**.
-- 👯 **Open to:** Collaborations on open-source tools, data-driven products, and applied ML projects.
-- 💼 **Featured work:** Pinned repositories below include API/DB testing, web architectures, and automation.
-- 📫 **Contact:** Reach out via LinkedIn or Email using the badges above.
-
----
-
-### 🚀 Tech Stack & Tools
-
-<div align="center">
-
-#### **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-#### **Web Development (Frontend & Backend)**
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-#### **Data Analysis & AI Model Training**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-#### **Databases, QA & DevOps**
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Web & Mobile</b><br/>
+      Responsive interfaces and reusable components using Angular, React, Astro, and Flutter.
+    </td>
+    <td width="33%" valign="top">
+      <b>Backend & Integration</b><br/>
+      REST APIs, ORMs, and enterprise integration with Node.js/Express, NestJS, Django, FastAPI, Flask, and MuleSoft.
+    </td>
+    <td width="33%" valign="top">
+      <b>Data, QA & AI</b><br/>
+      Data analytics pipelines, SQL validation, automated testing, and AI model training in Python.
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📊 GitHub Analytics & Activity
+### Tech Stack
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=14B8A6&icon_color=F97316" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=14B8A6" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=AlejaGg&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=F97316&currStreakLabel=14B8A6" alt="GitHub Streak" />
-</div>
+<table width="100%">
+  <tr>
+    <td width="22%"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" />
+      <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" />
+      <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+      <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=4479A1" />
+      <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26" />
+      <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend & Mobile</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=DD0031" />
+      <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro&logoColor=BC52EE" />
+      <img src="https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=02569B" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=38B2AC" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & APIs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" />
+      <img src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/NestJS-18181B?style=flat-square&logo=nestjs&logoColor=E0234E" />
+      <img src="https://img.shields.io/badge/Django-18181B?style=flat-square&logo=django&logoColor=092E20" />
+      <img src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688" />
+      <img src="https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/MuleSoft-18181B?style=flat-square&logo=mulesoft&logoColor=00A0DF" />
+      <img src="https://img.shields.io/badge/Sequelize-18181B?style=flat-square&logo=sequelize&logoColor=52B0E7" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=336791" />
+      <img src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1" />
+      <img src="https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3ECF8E" />
+      <img src="https://img.shields.io/badge/SQL_Server-18181B?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Data & AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy&logoColor=013243" />
+      <img src="https://img.shields.io/badge/scikit--learn-18181B?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
+      <img src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
+      <img src="https://img.shields.io/badge/Jupyter-18181B?style=flat-square&logo=jupyter&logoColor=F37626" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Tools & Workflow</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" />
+      <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED" />
+      <img src="https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=FF6C37" />
+      <img src="https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624" />
+      <img src="https://img.shields.io/badge/Scrum-18181B?style=flat-square&logo=scrumalliance&logoColor=009FDA" />
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlejaGg&theme=tokyo-night&bg_color=0D1117&color=14B8A6&line=F97316&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="95%" />
 </div>
 
 ---
 
-<div align="center">
-  <sub>Thanks for stopping by — feel free to explore my repositories or reach out to collaborate. ✨</sub>
-</div>
+### GitHub Activity
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" alt="GitHub Stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlejaGg&bg_color=0D1117&color=2DD4BF&line=FB923C&point=FFFFFF&area=true&hide_border=true" alt="Activity Graph" width="95%" />
+</p>
+
+---
+
+### Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlejaGg/AlejaGg/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AlejaGg/AlejaGg/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AlejaGg/AlejaGg/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:FB923C,100:0D1117&height=2" width="100%" />
