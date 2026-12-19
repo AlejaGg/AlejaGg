@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" role="img" aria-label="Miryam Guerrero — Software Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+    <clipPath id="tickerClip">
+      <rect x="0" y="0" width="1200" height="54" rx="6" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#tickerClip)">
+    
+    <rect x="0" y="0" width="1200" height="54" fill="url(#bgGrad)" />
+
+    
+    <rect x="0" y="0" width="1200" height="2" fill="#2DD4BF" fill-opacity="0.7" />
+    <rect x="0" y="52" width="1200" height="2" fill="#FB923C" fill-opacity="0.7" />
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="18s" repeatCount="indefinite" />
+
+      
+      <circle cx="52" cy="27" r="4" fill="#2DD4BF" />
+      <text x="72" y="33" fill="#E2E8F0" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.4">
+        MIRYAM GUERRERO — SOFTWARE ENGINEER
+      </text>
+
+      
+      <circle cx="515" cy="27" r="4" fill="#FB923C" />
+      <text x="535" y="33" fill="#5EEAD4" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.2">
+        FULL-STACK · REST APIs · QA &amp; AI
+      </text>
+
+      
+      <circle cx="945" cy="27" r="4" fill="#2DD4BF" />
+      <text x="965" y="33" fill="#CBD5E1" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.2">
+        GITHUB.COM/ALEJAGG
+      </text>
+
+      
+      <circle cx="1252" cy="27" r="4" fill="#2DD4BF" />
+      <text x="1272" y="33" fill="#E2E8F0" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.4">
+        MIRYAM GUERRERO — SOFTWARE ENGINEER
+      </text>
+
+      <circle cx="1715" cy="27" r="4" fill="#FB923C" />
+      <text x="1735" y="33" fill="#5EEAD4" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.2">
+        FULL-STACK · REST APIs · QA &amp; AI
+      </text>
+
+      <circle cx="2145" cy="27" r="4" fill="#2DD4BF" />
+      <text x="2165" y="33" fill="#CBD5E1" font-family="Fira Code, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="1.2">
+        GITHUB.COM/ALEJAGG
+      </text>
+    </g>
+  </g>
+</svg>
