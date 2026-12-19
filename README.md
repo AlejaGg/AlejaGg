@@ -9,40 +9,43 @@
 <a href="https://github.com/AlejaGg">
   <img src="./cinta.svg" alt="Miryam Guerrero — Software Engineer" width="100%" />
 </a>
-<br>
-</br>
+
+<br/>
+
 <!-- ==================== ENLACES SOCIALES ==================== -->
 <p align="center">
-  <a href="https://github.com/AlejaGg" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/AlejaGg">
+    <img src="https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/TU-USUARIO/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/TU-USUARIO/">
+    <img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <a href="mailto:alejaguerrero083@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  <a href="mailto:alejaguerrero083@gmail.com">
+    <img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=F97316" alt="Email" />
   </a>
-  <a href="https://TU-PORTAFOLIO.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio" />
+  <a href="https://TU-PORTAFOLIO.com">
+    <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=google-chrome&logoColor=2DD4BF" alt="Portfolio" />
   </a>
-</p>
-<br>
-</br>
-<!-- ==================== FRANJA: ABOUT ME ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=ABOUT%20ME&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
 </p>
 
-<p align="left">
-  Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity to turn complex requirements into reliable, scalable software.
-</p>
+<!-- ==================== SECCIÓN: ABOUT ME ==================== -->
+---
+
+<table width="100%">
+  <tr>
+    <td width="6" bgcolor="#0D9488"></td>
+    <td><strong>ABOUT ME</strong></td>
+  </tr>
+</table>
+
+Software Engineer focused on building maintainable full-stack and cross-platform applications, designing clean REST APIs, analyzing data for decision-making, and training machine learning models. I work with SOLID principles, layered architectures, and relational database integrity to turn complex requirements into reliable, scalable software.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SOLID_Principles-0D1117?style=for-the-badge&logo=checkmarx&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/SOLID_Principles-0F766E?style=for-the-badge&logo=checkmarx&logoColor=FFFFFF" alt="SOLID Principles" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Layered_Architecture-0D1117?style=for-the-badge&logo=databricks&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/Layered_Architecture-0F766E?style=for-the-badge&logo=databricks&logoColor=FFFFFF" alt="Layered Architecture" />
   &nbsp;
-  <img src="https://img.shields.io/badge/Relational_Integrity-0D1117?style=for-the-badge&logo=postgresql&logoColor=2DD4BF" />
+  <img src="https://img.shields.io/badge/Relational_Integrity-0F766E?style=for-the-badge&logo=postgresql&logoColor=FFFFFF" alt="Relational Integrity" />
 </p>
 
 <br/>
@@ -51,13 +54,13 @@
   <thead>
     <tr>
       <th width="33%" align="center">
-        <img src="https://img.shields.io/badge/WEB_%26_MOBILE-0D1117?style=flat-square&logo=react&logoColor=2DD4BF" alt="Web & Mobile" />
+        <img src="https://img.shields.io/badge/WEB_%26_MOBILE-115E59?style=flat-square&logo=react&logoColor=FFFFFF" alt="Web & Mobile" />
       </th>
       <th width="33%" align="center">
-        <img src="https://img.shields.io/badge/BACKEND_%26_API-0D1117?style=flat-square&logo=nodedotjs&logoColor=2DD4BF" alt="Backend & API" />
+        <img src="https://img.shields.io/badge/BACKEND_%26_API-115E59?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Backend & API" />
       </th>
       <th width="33%" align="center">
-        <img src="https://img.shields.io/badge/DATA,_QA_%26_AI-0D1117?style=flat-square&logo=python&logoColor=2DD4BF" alt="Data, QA & AI" />
+        <img src="https://img.shields.io/badge/DATA,_QA_%26_AI-115E59?style=flat-square&logo=python&logoColor=FFFFFF" alt="Data, QA & AI" />
       </th>
     </tr>
   </thead>
@@ -90,10 +93,16 @@
     </tr>
   </tbody>
 </table>
-<!-- ==================== FRANJA: EXPERIENCE ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:7C2D12,50:FB923C,75:7C2D12,100:0D1117&height=42&text=EXPERIENCE&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
-</p>
+
+<!-- ==================== SECCIÓN: EXPERIENCE ==================== -->
+---
+
+<table width="100%">
+  <tr>
+    <td width="6" bgcolor="#0D9488"></td>
+    <td><strong>EXPERIENCE</strong></td>
+  </tr>
+</table>
 
 <table width="100%">
   <thead>
@@ -105,7 +114,7 @@
   <tbody>
     <tr>
       <td width="28%" valign="top" align="left">
-        <img src="https://img.shields.io/badge/MENTOR_PRO-0D1117?style=flat-square&logo=briefcase&logoColor=FB923C" alt="MENTOR PRO" /><br/>
+        <img src="https://img.shields.io/badge/MENTOR_PRO-9A3412?style=flat-square&logo=briefcase&logoColor=FFFFFF" alt="MENTOR PRO" /><br/>
         <b>Mar 2025 – Nov 2025</b>
       </td>
       <td width="72%" valign="top" align="left">
@@ -115,7 +124,7 @@
     </tr>
     <tr>
       <td width="28%" valign="top" align="left">
-        <img src="https://img.shields.io/badge/RIOSOFt369-0D1117?style=flat-square&logo=code&logoColor=FB923C" alt="Riosoft369" /><br/>
+        <img src="https://img.shields.io/badge/RIOSOFT369-9A3412?style=flat-square&logo=code&logoColor=FFFFFF" alt="Riosoft369" /><br/>
         <b>Aug 2025 – Sep 2025 · Jul 2026</b>
       </td>
       <td width="72%" valign="top" align="left">
@@ -125,7 +134,7 @@
     </tr>
     <tr>
       <td width="28%" valign="top" align="left">
-        <img src="https://img.shields.io/badge/BI--DATA_RESEARCH-0D1117?style=flat-square&logo=chartdotjs&logoColor=FB923C" alt="BI-Data Research" /><br/>
+        <img src="https://img.shields.io/badge/BI--DATA_RESEARCH-9A3412?style=flat-square&logo=chartdotjs&logoColor=FFFFFF" alt="BI-Data Research" /><br/>
         <b>Sep 2025 – Feb 2026</b>
       </td>
       <td width="72%" valign="top" align="left">
@@ -135,7 +144,7 @@
     </tr>
     <tr>
       <td width="28%" valign="top" align="left">
-        <img src="https://img.shields.io/badge/TELE--EDUCATION-0D1117?style=flat-square&logo=moodle&logoColor=FB923C" alt="Tele-Education" /><br/>
+        <img src="https://img.shields.io/badge/TELE--EDUCATION-9A3412?style=flat-square&logo=moodle&logoColor=FFFFFF" alt="Tele-Education" /><br/>
         <b>Mar 2025 – Jul 2025</b>
       </td>
       <td width="72%" valign="top" align="left">
@@ -145,10 +154,16 @@
     </tr>
   </tbody>
 </table>
-<!-- ==================== FRANJA: TECH STACK ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:1E3A8A,50:3B82F6,75:1E3A8A,100:0D1117&height=42&text=TECH%20STACK&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
-</p>
+
+<!-- ==================== SECCIÓN: TECH STACK ==================== -->
+---
+
+<table width="100%">
+  <tr>
+    <td width="6" bgcolor="#0D9488"></td>
+    <td><strong>TECH STACK</strong></td>
+  </tr>
+</table>
 
 <div align="center">
 
@@ -156,93 +171,112 @@
   <tr>
     <td width="22%"><b>Languages</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" />
-      <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" />
-      <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-      <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=4479A1" />
-      <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26" />
-      <img src="https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6" />
+      <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=38BDF8" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=FACC15" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/SQL-1E293B?style=flat-square&logo=postgresql&logoColor=93C5FD" alt="SQL" />
+      <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=FB923C" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css3&logoColor=38BDF8" alt="CSS3" />
     </td>
   </tr>
   <tr>
-    <td><b>Frontend & Mobile</b></td>
+    <td><b>Frontend &amp; Mobile</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Angular-18181B?style=flat-square&logo=angular&logoColor=DD0031" />
-      <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro&logoColor=BC52EE" />
-      <img src="https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=02569B" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=38B2AC" />
+      <img src="https://img.shields.io/badge/Angular-1E293B?style=flat-square&logo=angular&logoColor=F87171" alt="Angular" />
+      <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=22D3EE" alt="React" />
+      <img src="https://img.shields.io/badge/Astro-1E293B?style=flat-square&logo=astro&logoColor=C084FC" alt="Astro" />
+      <img src="https://img.shields.io/badge/Flutter-1E293B?style=flat-square&logo=flutter&logoColor=38BDF8" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=2DD4BF" alt="Tailwind CSS" />
     </td>
   </tr>
   <tr>
-    <td><b>Backend & APIs</b></td>
+    <td><b>Backend &amp; APIs</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=nodedotjs&logoColor=339933" />
-      <img src="https://img.shields.io/badge/Express-18181B?style=flat-square&logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/NestJS-18181B?style=flat-square&logo=nestjs&logoColor=E0234E" />
-      <img src="https://img.shields.io/badge/Django-18181B?style=flat-square&logo=django&logoColor=092E20" />
-      <img src="https://img.shields.io/badge/FastAPI-18181B?style=flat-square&logo=fastapi&logoColor=009688" />
-      <img src="https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/MuleSoft-18181B?style=flat-square&logo=mulesoft&logoColor=00A0DF" />
-      <img src="https://img.shields.io/badge/Sequelize-18181B?style=flat-square&logo=sequelize&logoColor=52B0E7" />
+      <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=4ADE80" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
+      <img src="https://img.shields.io/badge/NestJS-1E293B?style=flat-square&logo=nestjs&logoColor=FB7185" alt="NestJS" />
+      <img src="https://img.shields.io/badge/Django-1E293B?style=flat-square&logo=django&logoColor=34D399" alt="Django" />
+      <img src="https://img.shields.io/badge/FastAPI-1E293B?style=flat-square&logo=fastapi&logoColor=2DD4BF" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Flask-1E293B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" />
+      <img src="https://img.shields.io/badge/MuleSoft-1E293B?style=flat-square&logo=mulesoft&logoColor=38BDF8" alt="MuleSoft" />
+      <img src="https://img.shields.io/badge/Sequelize-1E293B?style=flat-square&logo=sequelize&logoColor=60A5FA" alt="Sequelize" />
     </td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=336791" />
-      <img src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1" />
-      <img src="https://img.shields.io/badge/Supabase-18181B?style=flat-square&logo=supabase&logoColor=3ECF8E" />
-      <img src="https://img.shields.io/badge/SQL_Server-18181B?style=flat-square&logo=microsoftsqlserver&logoColor=CC2927" />
+      <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat-square&logo=postgresql&logoColor=60A5FA" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=38BDF8" alt="MySQL" />
+      <img src="https://img.shields.io/badge/Supabase-1E293B?style=flat-square&logo=supabase&logoColor=34D399" alt="Supabase" />
+      <img src="https://img.shields.io/badge/SQL_Server-1E293B?style=flat-square&logo=microsoftsqlserver&logoColor=F87171" alt="SQL Server" />
     </td>
   </tr>
   <tr>
-    <td><b>Data & AI</b></td>
+    <td><b>Data &amp; AI</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas&logoColor=white" />
-      <img src="https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy&logoColor=013243" />
-      <img src="https://img.shields.io/badge/scikit--learn-18181B?style=flat-square&logo=scikitlearn&logoColor=F7931E" />
-      <img src="https://img.shields.io/badge/PyTorch-18181B?style=flat-square&logo=pytorch&logoColor=EE4C2C" />
-      <img src="https://img.shields.io/badge/Jupyter-18181B?style=flat-square&logo=jupyter&logoColor=F37626" />
+      <img src="https://img.shields.io/badge/Pandas-1E293B?style=flat-square&logo=pandas&logoColor=FFFFFF" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-1E293B?style=flat-square&logo=numpy&logoColor=38BDF8" alt="NumPy" />
+      <img src="https://img.shields.io/badge/scikit--learn-1E293B?style=flat-square&logo=scikitlearn&logoColor=FB923C" alt="scikit-learn" />
+      <img src="https://img.shields.io/badge/PyTorch-1E293B?style=flat-square&logo=pytorch&logoColor=F87171" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/Jupyter-1E293B?style=flat-square&logo=jupyter&logoColor=FB923C" alt="Jupyter" />
     </td>
   </tr>
   <tr>
-    <td><b>Tools & Workflow</b></td>
+    <td><b>Tools &amp; Workflow</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" />
-      <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED" />
-      <img src="https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=FF6C37" />
-      <img src="https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624" />
-      <img src="https://img.shields.io/badge/Scrum-18181B?style=flat-square&logo=scrumalliance&logoColor=009FDA" />
+      <img src="https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=FB923C" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=60A5FA" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=38BDF8" alt="Docker" />
+      <img src="https://img.shields.io/badge/Postman-1E293B?style=flat-square&logo=postman&logoColor=FB923C" alt="Postman" />
+      <img src="https://img.shields.io/badge/Linux-1E293B?style=flat-square&logo=linux&logoColor=FACC15" alt="Linux" />
+      <img src="https://img.shields.io/badge/Scrum-1E293B?style=flat-square&logo=scrumalliance&logoColor=38BDF8" alt="Scrum" />
     </td>
   </tr>
 </table>
 
 </div>
 
-<!-- ==================== FRANJA: GITHUB ACTIVITY ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:115E59,50:2DD4BF,75:115E59,100:0D1117&height=42&text=GITHUB%20ACTIVITY&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
-</p>
+<!-- ==================== SECCIÓN: GITHUB ACTIVITY ==================== -->
+---
+
+<table width="100%">
+  <tr>
+    <td width="6" bgcolor="#0D9488"></td>
+    <td><strong>GITHUB ACTIVITY</strong></td>
+  </tr>
+</table>
 
 <details open>
-  <summary><b>Estadísticas y Rachas</b></summary>
+  <summary><b>Stats &amp; Streaks</b></summary>
   <br/>
   <p align="center">
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" alt="GitHub Stats" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top Languages" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" />
+      <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&icon_color=EA580C&text_color=1E293B" alt="GitHub Stats" />
+    </picture>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" />
+      <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=1E293B" alt="Top Languages" />
+    </picture>
   </p>
 
   <p align="center">
-    <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" alt="GitHub Streak" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" />
+      <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=FFFFFF&ring=0F766E&fire=EA580C&currStreakLabel=0F766E&sideNums=0F172A&sideLabels=475569&dates=475569" alt="GitHub Streak" />
+    </picture>
   </p>
 </details>
 
-<!-- ==================== FRANJA: CONTRIBUTION SNAKE ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,25:7C2D12,50:FB923C,75:7C2D12,100:0D1117&height=42&text=CONTRIBUTION%20SNAKE&fontSize=16&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
-</p>
+<!-- ==================== SECCIÓN: CONTRIBUTION SNAKE ==================== -->
+---
+
+<table width="100%">
+  <tr>
+    <td width="6" bgcolor="#0D9488"></td>
+    <td><strong>CONTRIBUTION SNAKE</strong></td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
