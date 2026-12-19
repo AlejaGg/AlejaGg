@@ -51,6 +51,53 @@ Software Engineer focused on building maintainable full-stack and cross-platform
 
 ---
 
+### Experience
+
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <b>MENTOR PRO</b><br/>
+      <sub>Mar 2025 – Nov 2025</sub>
+    </td>
+    <td valign="top">
+      <b>Web Developer & Administrator</b><br/>
+      End-to-end web platform management, feature implementation, performance optimization, and technical leadership.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Riosoft369</b><br/>
+      <sub>Aug 2025 – Sep 2025 · Jul 2026</sub>
+    </td>
+    <td valign="top">
+      <b>Software Developer (Practical Recognition)</b><br/>
+      REST API development with Node.js and Express, MySQL schema design, Sequelize ORM, reusable Angular UI components, Git workflows, and SOLID architecture.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>BI-Data Research</b><br/>
+      <sub>Sep 2025 – Feb 2026</sub>
+    </td>
+    <td valign="top">
+      <b>Researcher</b><br/>
+      Business Intelligence and Data Analytics tooling supporting MSME ecosystems in Riobamba and Ambato.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Tele-Education Digital Production</b><br/>
+      <sub>Mar 2025 – Jul 2025</sub>
+    </td>
+    <td valign="top">
+      <b>Digital Production & Design Assistant</b><br/>
+      Interactive learning resources, responsive HTML/CSS layouts for Moodle, H5P prototypes, and AI-assisted educational activities.
+    </td>
+  </tr>
+</table>
+
+---
+
 ### Tech Stack
 
 <div align="center">
