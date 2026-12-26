@@ -1,0 +1,47 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    # Se actualiza todos los días a las 03:00 UTC
+    - cron: "0 3 * * *"
+  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
+
+permissions:
+  contents: write
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      # 1) Tarjeta principal de estadísticas (modo oscuro)
+      - name: Generate stats (dark)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics-dark.svg
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Guayaquil
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_display: columns
+          template: classic
+          dark_mode: yes
+
+      # 2) Tarjeta principal de estadísticas (modo claro)
+      - name: Generate stats (light)
+        uses: lowlighter/metrics@latest
+        with:
+          filename: github-metrics-light.svg
+          token: ${{ secrets.METRICS_TOKEN || github.token }}
+          base: header, activity, community, repositories, metadata
+          config_timezone: America/Guayaquil
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          config_display: columns
+          template: classic
