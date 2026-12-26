@@ -43,7 +43,6 @@
 </p>
 
 <!-- ==================== SECCIÓN: ABOUT ME ==================== -->
----
 
 ## <sup>`01`</sup> 𝗔𝗕𝗢𝗨𝗧 𝗠𝗘
 
@@ -104,7 +103,6 @@ Software Engineer focused on building maintainable full-stack and cross-platform
 </table>
 
 <!-- ==================== SECCIÓN: EXPERIENCE ==================== -->
----
 
 ## <sup>`02`</sup> 𝗘𝗫𝗣𝗘𝗥𝗜𝗘𝗡𝗖𝗘
 
@@ -260,7 +258,7 @@ Software Engineer focused on building maintainable full-stack and cross-platform
   </tbody>
 </table>
 <!-- ==================== SECCIÓN: GITHUB ACTIVITY ==================== -->
----
+
 
 ## <sup>`04`</sup> 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬
 
@@ -273,7 +271,6 @@ Software Engineer focused on building maintainable full-stack and cross-platform
 </p>
 
 <!-- ==================== SECCIÓN: CONTRIBUTION SNAKE ==================== -->
----
 
 ## <sup>`05`</sup> 𝗖𝗢𝗡𝗧𝗥𝗜𝗕𝗨𝗧𝗜𝗢𝗡 𝗦𝗡𝗔𝗞𝗘
 
