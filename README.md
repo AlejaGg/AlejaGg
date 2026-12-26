@@ -239,34 +239,15 @@ Software Engineer focused on building maintainable full-stack and cross-platform
 <!-- ==================== SECCIÓN: GITHUB ACTIVITY ==================== -->
 ---
 
-<table width="100%">
-  <tr>
-    <td width="6" bgcolor="#0D9488"></td>
-    <td><strong>GITHUB ACTIVITY</strong></td>
-  </tr>
-</table>
+## <sup>`04`</sup> 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗧𝗜𝗩𝗜𝗧𝗬
 
-<details open>
-  <summary><b>Stats &amp; Streaks</b></summary>
-  <br/>
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2DD4BF&icon_color=FB923C&text_color=C9D1D9" />
-      <img height="160" src="https://github-readme-stats.vercel.app/api?username=AlejaGg&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0F766E&icon_color=EA580C&text_color=1E293B" alt="GitHub Stats" />
-    </picture>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=0D1117&title_color=2DD4BF&text_color=C9D1D9" />
-      <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlejaGg&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F766E&text_color=1E293B" alt="Top Languages" />
-    </picture>
-  </p>
-
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=0D1117&ring=2DD4BF&fire=FB923C&currStreakLabel=2DD4BF&sideNums=E6EDF3&sideLabels=8B949E&dates=8B949E" />
-      <img src="https://streak-stats.demolab.com?user=AlejaGg&hide_border=true&background=FFFFFF&ring=0F766E&fire=EA580C&currStreakLabel=0F766E&sideNums=0F172A&sideLabels=475569&dates=475569" alt="GitHub Streak" />
-    </picture>
-  </p>
-</details>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./github-metrics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./github-metrics-light.svg" />
+    <img src="./github-metrics-dark.svg" alt="GitHub Metrics" width="100%" />
+  </picture>
+</p>
 
 <!-- ==================== SECCIÓN: CONTRIBUTION SNAKE ==================== -->
 ---
